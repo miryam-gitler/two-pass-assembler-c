@@ -1,9 +1,9 @@
 # Two-Pass Assembler in C
 
+A modular two-pass assembler implemented in ANSI C that translates custom assembly source files (`.as`) into machine code output files (`.ob`, `.ent`, `.ext`), including a pre-assembler macro expansion stage.
+
 ## My Contribution
 This was an academic team project. I was primarily responsible for the **Pre-Assembler** (`pre_assembler.c` / `.h`) and the **Second Pass** (`second_pass.c` / `.h`), including macro expansion, `.entry`/`.extern` validation, symbol address resolution, and final machine code encoding into `.ob`, `.ent`, and `.ext` files.
-
-A modular two-pass assembler implemented in ANSI C that translates custom assembly source files (`.as`) into machine code output files (`.ob`, `.ent`, `.ext`), including a pre-assembler macro expansion stage.
 
 ## Architecture & Key Modules
 - **Pre-Assembler (`pre_assembler.c` / `.h`):** Expands macros and generates `.am` files prior to assembly.
