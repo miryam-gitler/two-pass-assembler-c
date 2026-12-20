@@ -1,0 +1,6 @@
+# Compiled object files & executable
+*.o
+assembler
+
+# macOS metadata
+.DS_Store

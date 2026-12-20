@@ -1,0 +1,7 @@
+.entry LIST
+.extern W
+MAIN: add r3, LIST
+hi mcro GEN_MC
+ lea STR, r6
+ inc r6
+ mov r3, K
